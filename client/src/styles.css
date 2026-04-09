@@ -1,0 +1,8 @@
+body { font-family: Arial, sans-serif; background: #f4f7fb; margin: 0; }
+.container { max-width: 600px; margin: 40px auto; background: white; padding: 24px; border-radius: 12px; }
+.input-row { display: flex; gap: 8px; }
+input { flex: 1; padding: 10px; }
+button { padding: 10px 14px; cursor: pointer; }
+ul { list-style: none; padding: 0; }
+li { display: flex; justify-content: space-between; margin-top: 10px; padding: 10px; background: #eef3f8; border-radius: 8px; }
+.done { text-decoration: line-through; color: gray; }
